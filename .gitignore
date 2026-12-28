@@ -1,6 +1,7 @@
 # 第三方大型资料：保留在本地，不进入 Git
 /正点原子领航者ZYNQ开发板资料/
 /docs/reference/
+/docs/riscv-unprivileged.pdf
 
 # Vivado 工程生成目录；保留 .xpr，自有 RTL 放在 /rtl
 vivado/**/*.cache/
@@ -32,6 +33,7 @@ build/
 *.vcd
 *.fst
 *.wdb
+*.wcfg
 
 # 会话截图分析等临时文件
 /.tmp/
