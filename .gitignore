@@ -33,6 +33,9 @@ build/
 *.fst
 *.wdb
 
+# 会话截图分析等临时文件
+/.tmp/
+
 # 操作系统与编辑器
 Thumbs.db
 Desktop.ini
