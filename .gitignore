@@ -1,0 +1,41 @@
+# 第三方大型资料：保留在本地，不进入 Git
+/正点原子领航者ZYNQ开发板资料/
+/docs/reference/
+
+# Vivado 工程生成目录；保留 .xpr，自有 RTL 放在 /rtl
+vivado/**/*.cache/
+vivado/**/*.hw/
+vivado/**/*.ip_user_files/
+vivado/**/*.sim/
+vivado/**/*.runs/
+vivado/**/*.gen/
+vivado/**/*.srcs/
+vivado/**/*.jou
+vivado/**/*.log
+vivado/**/*.str
+vivado/**/*.dcp
+vivado/**/*.bit
+vivado/**/*.bin
+vivado/**/*.ltx
+vivado/**/*.wdb
+vivado/**/*.xsa
+
+# Vivado 在当前目录产生的临时文件
+/.Xil/
+/*.jou
+/*.log
+/*.str
+
+# Verilator 与其他仿真生成物
+obj_dir/
+build/
+*.vcd
+*.fst
+*.wdb
+
+# 操作系统与编辑器
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+.idea/
